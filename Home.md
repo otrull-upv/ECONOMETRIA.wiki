@@ -82,5 +82,3 @@ ECONOMETRIA es una aplicación desarrollada para el aprendizaje y aplicación pr
 - [[Tutorial-06-Prevision con ARIMA]]
 - [[Tutorial-07-ARIMAX con Variables Externas]]
 
-
-``
