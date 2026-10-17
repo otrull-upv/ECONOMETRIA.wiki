@@ -48,8 +48,8 @@ ECONOMETRIA es una aplicación desarrollada para el aprendizaje y aplicación pr
 ### Primeros pasos
 
 - [[Instalacion]]
-- [[Primeros-Pasos]]
-- [[Carga-de-Datos]]
+- [[Primeros Pasos]]
+- [[Carga de Datos]]
 - [[Accesibilidad]]
 
 ### Regresión
