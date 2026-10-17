@@ -12,7 +12,7 @@ Esta secci√≥n incluye ejemplos paso a paso para aprender a utilizar la aplicaci√
 
 ### Series temporales
 
-- [[Tutorial-04-Analisis-de-una-Serie]]
-- [[Tutorial-05-Prevision-con-ETS]]
-- [[Tutorial-06-Prevision-con-ARIMA]]
-- [[Tutorial-07-ARIMAX-con-Variables-Externas]]
+- [[Tutorial-04-Analisis de una Serie]]
+- [[Tutorial-05-Prevision con ETS]]
+- [[Tutorial-06-Prevision con ARIMA]]
+- [[Tutorial-07-ARIMAX con Variables Externas]]
