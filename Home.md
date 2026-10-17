@@ -54,21 +54,21 @@ ECONOMETRIA es una aplicación desarrollada para el aprendizaje y aplicación pr
 
 ### Regresión
 
-- [[Modelos-de-Regresion]]
-- [[Diagnostico-del-Modelo]]
+- [[Modelos de Regresion]]
+- [[Diagnostico del Modelo]]
 - [[Prediccion]]
 
 ### Series temporales
 
-- [[Series-Temporales]]
+- [[Series Temporales]]
 - [[Descomposicion]]
-- [[Modelos-ETS]]
-- [[Modelos-ARIMA]]
-- [[Modelos-ARIMAX]]
-- [[Validacion-de-Residuos]]
+- [[Modelos ETS]]
+- [[Modelos ARIMA]]
+- [[Modelos ARIMAX]]
+- [[Validacion de Residuos]]
 
 ### Ayuda
 
 - [[FAQ]]
-- [[Resolucion-de-Problemas]]
+- [[Resolucion de Problemas]]
 ``
